@@ -68,7 +68,7 @@ void yyerror(const char *msg) {
 }
 ```
 # Output
-<img width="1230" height="880" alt="image" src="https://github.com/user-attachments/assets/095ece7c-3553-4dbf-816b-7138d84d2180" />
+<img width="1450" height="1085" alt="image" src="https://github.com/user-attachments/assets/dcf20ed7-de26-416d-8638-9d2febeebc24" />
 
 # Result
 A YACC program to recognize a valid variable which starts with a letter followed by any number of letters or digits is executed successfully and the output is verified.
